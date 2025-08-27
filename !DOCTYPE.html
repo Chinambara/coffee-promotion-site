@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Bliss - Premium Coffee Products</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Coffee Bliss</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section id="hero">
+        <h2>Discover the Perfect Brew for Your Day</h2>
+        <p>Premium coffee beans, blends, and accessories. Awake your senses with Coffee Bliss.</p>
+        <button onclick="scrollToSection('products')">Shop Now</button>
+    </section>
+    
+    <section id="about">
+        <h2>About Our Coffee</h2>
+        <p>At Coffee Bliss, we source the finest Arabica and Robusta beans from sustainable farms. Our expertly roasted blends bring rich flavors to your cup every morning. Perfect for home use, offices, or gifts!</p>
+        <img src="https://via.placeholder.com/400x300?text=Coffee+Beans" alt="Coffee Beans" />
+    </section>
+    
+    <section id="products">
+        <h2>Our Featured Products</h2>
+        <div class="product-slider">
+            <div class="product" style="background-image: url('https://via.placeholder.com/300x300?text=Espresso+Blend');">
+                <h3>Espresso Blend</h3>
+                <p>$15.99 - Bold and rich, perfect for espresso lovers.</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product" style="background-image: url('https://via.placeholder.com/300x300?text=Colombian+Arabica');">
+                <h3>Colombian Arabica</h3>
+                <p>$18.99 - Smooth and fruity, harvested in the highlands.</p>
+                <button>Buy Now</button>
+            </div>
+            <div class="product" style="background-image: url('https://via.placeholder.com/300x300?text=French+Roast');">
+                <h3>French Roast</h3>
+                <p>$14.99 - Dark and smoky, for the bold palate.</p>
+                <button>Buy Now</button>
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contactForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            
+            <label for="message">Message:</label>
+            <textarea id="message" required></textarea>
+            
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+    
+    <footer>
+        <p>&copy; 2023 Coffee Bliss. All rights reserved.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
